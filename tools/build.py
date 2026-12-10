@@ -18,7 +18,7 @@ KNOWS = ["Inteligencia artificial para negocios", "Agentes de IA para ventas",
          "Automatización", "Threads", "Marketing en redes sociales", "Reels y vídeo corto",
          "DevOps", "Telegram para empresas"]
 TELEGRAM, LINKEDIN, GITHUB = "KristinaPerez9", "cristinaperez285", "kristinaperez"
-SAME_AS = [f"https://t.me/{TELEGRAM}", f"https://www.linkedin.com/in/{LINKEDIN}/",
+SAME_AS = [f"https://www.linkedin.com/in/{LINKEDIN}/",
            f"https://github.com/{GITHUB}"]
 IMAGE = f"{BASE}/avatar.jpg"
 POSTER = f"{BASE}/img/conferencia-global-threads.jpg"
@@ -127,7 +127,6 @@ def nav(active=""):
     </div>
     <div class="nav-pill nav-pill-right">
       <div class="nav-icons">
-        <a href="https://t.me/{TELEGRAM}" target="_blank" rel="noopener noreferrer me" title="Telegram" aria-label="Telegram">{ICON_TG}</a>
         <a href="https://www.linkedin.com/in/{LINKEDIN}/" target="_blank" rel="noopener noreferrer me" title="LinkedIn" aria-label="LinkedIn">{ICON_LI}</a>
         <a href="https://github.com/{GITHUB}" target="_blank" rel="noopener noreferrer me" title="GitHub" aria-label="GitHub">{ICON_GH}</a>
       </div>
@@ -232,7 +231,7 @@ home_body = f"""  <main id="contenido">
       <h2>Soluciones para tu negocio</h2>
       <ul class="cards">
         <li><h3>Agentes de IA para ventas</h3><p>Asistentes para gestionar conversaciones, responder preguntas y organizar oportunidades comerciales.</p></li>
-        <li><h3>Contenido y Reels</h3><p>Flujos de trabajo para preparar ideas, publicaciones y vídeos cortos con apoyo de IA. <a href="/guias/reels/" lang="ru">Как смонтировать и опубликовать рилс ↗</a></p></li>
+        <li><h3>Contenido y Reels</h3><p>Flujos de trabajo para preparar ideas, publicaciones y vídeos cortos con apoyo de IA. <a href="/guias/reels/">Cómo editar y publicar un reel ↗</a></p></li>
         <li><h3>Perfiles y avatares</h3><p>Revisión de biografías y herramientas para definir la presentación de tu negocio en redes.</p></li>
         <li><h3>Automatización</h3><p>Integraciones entre formularios, mensajería, datos y las herramientas de tu equipo.</p></li>
       </ul>
@@ -243,8 +242,8 @@ home_body = f"""  <main id="contenido">
       <div class="prose"><p>Un espacio para el portafolio, los productos digitales en desarrollo y los materiales prácticos para pequeños negocios.</p></div>
       <ol class="post-list" style="margin-top:16px">
         <li><a href="/cac/">Empresas españolas en Asia Central y el Cáucaso</a><span class="year">Casos</span></li>
-        <li><a href="/ai/" lang="ru">ИИ: разборы инструментов</a><span class="year">IA</span></li>
-        <li><a href="/guias/reels/" lang="ru">Как смонтировать и опубликовать рилс</a><span class="year">Guía</span></li>
+        <li><a href="/ai/">IA: análisis de herramientas</a><span class="year">IA</span></li>
+        <li><a href="/guias/reels/">Cómo editar y publicar un reel</a><span class="year">Guía</span></li>
       </ol>
     </section>
 
@@ -252,7 +251,6 @@ home_body = f"""  <main id="contenido">
       <h2>Contacto</h2>
       <ul class="contact-list">
         <li><span class="platform">{ICON_MAIL} Email</span><a href="mailto:contact@kristinaperes.es">contact@kristinaperes.es</a></li>
-        <li><span class="platform">{ICON_TG.replace('15', '13')} Telegram</span><a href="https://t.me/{TELEGRAM}" target="_blank" rel="noopener noreferrer">@{TELEGRAM} ↗</a></li>
         <li><span class="platform">{ICON_LI.replace('15', '13')} LinkedIn</span><a href="https://www.linkedin.com/in/{LINKEDIN}/" target="_blank" rel="noopener noreferrer">{LINKEDIN} ↗</a></li>
         <li><span class="platform">{ICON_GH.replace('15', '13')} GitHub</span><a href="https://github.com/{GITHUB}" target="_blank" rel="noopener noreferrer">{GITHUB} ↗</a></li>
       </ul>
@@ -289,7 +287,7 @@ about_body = f"""  <main id="contenido" class="post-main">
         <ul>
           <li><a href="/#conferencia">Conferencia Global Threads</a>: una hora online y gratuita para aprender a usar Threads sin pagar anuncios.</li>
           <li><a href="/cac/">Empresas españolas en Asia Central y el Cáucaso</a>: casos con maquetas de canales de Telegram en el idioma local.</li>
-          <li><a href="/ai/" lang="ru">Разборы ИИ-инструментов</a> y <a href="/guias/reels/">la guía de Reels</a> (en ruso).</li>
+          <li><a href="/ai/">Análisis de herramientas de IA</a> y <a href="/guias/reels/">la guía para editar y publicar reels</a>.</li>
           <li><a href="/contacto/">Contacto</a> y <a href="/privacidad/">privacidad</a>.</li>
         </ul>
         <h3>Desde Zaragoza</h3>
@@ -331,7 +329,6 @@ contact_body = f"""  <main id="contenido" class="post-main">
     <section class="section glass reveal">
       <h2>Redes</h2>
       <ul class="contact-list">
-        <li><span class="platform">{ICON_TG.replace('15', '13')} Telegram</span><a href="https://t.me/{TELEGRAM}" target="_blank" rel="noopener noreferrer">@{TELEGRAM} ↗</a></li>
         <li><span class="platform">{ICON_LI.replace('15', '13')} LinkedIn</span><a href="https://www.linkedin.com/in/{LINKEDIN}/" target="_blank" rel="noopener noreferrer">{LINKEDIN} ↗</a></li>
         <li><span class="platform">{ICON_GH.replace('15', '13')} GitHub</span><a href="https://github.com/{GITHUB}" target="_blank" rel="noopener noreferrer">{GITHUB} ↗</a></li>
       </ul>
@@ -347,7 +344,7 @@ contact_body = f"""  <main id="contenido" class="post-main">
   </main>"""
 
 write("contacto/index.html", page(head(f"Contacto — {NAME}",
-                                       "Cómo contactar con Cristina Pérez y KristinaPeres.es: correo electrónico, Telegram, LinkedIn y GitHub.",
+                                       "Cómo contactar con Cristina Pérez y KristinaPeres.es: correo electrónico, LinkedIn y GitHub.",
                                        contact_url, "website", contact_ld), contact_body, "contact"))
 
 
@@ -381,7 +378,7 @@ priv_body = f"""  <main id="contenido" class="post-main">
         <p>El sitio no usa Google Analytics, Yandex Metrica ni otras herramientas de analítica o publicidad. Si en el futuro se añade alguna, solo se cargará después de tu consentimiento y esta página se actualizará.</p>
 
         <h3>Servicios externos</h3>
-        <p>Las páginas enlazan a Telegram, LinkedIn, GitHub y otros sitios. Al abrir esos enlaces sales de KristinaPeres.es y se aplican las normas de privacidad de cada servicio.</p>
+        <p>Las páginas enlazan a LinkedIn, GitHub y otros sitios. Al abrir esos enlaces sales de KristinaPeres.es y se aplican las normas de privacidad de cada servicio.</p>
 
         <h3>Contacto</h3>
         <p>Para cualquier pregunta sobre esta página, usa la <a href="/contacto/">página de contacto</a>. Este texto describe el funcionamiento real del sitio y no incluye datos legales que no estén confirmados.</p>
@@ -449,9 +446,9 @@ write("llms.txt", f"""# {NAME} — KristinaPeres.es
 - [Empresas españolas en Asia Central y el Cáucaso]({BASE}/cac/): casos con maquetas de canales de Telegram en el idioma local
 - [Liderkit: de Guarromán a Shymkent]({BASE}/cac/liderkit/)
 - [Agrosevilla: la aceituna sevillana en la mesa kazaja]({BASE}/cac/agrosevilla/)
-- [ИИ: разборы инструментов]({BASE}/ai/) (ruso)
+- [IA: análisis de herramientas]({BASE}/ai/) (en ruso)
 - [Ducter: ИИ-партнёр, который сам раздаёт работу агентам]({BASE}/ai/ducter/) (ruso)
-- [Как смонтировать и опубликовать рилс]({BASE}/guias/reels/) (ruso)
+- [Cómo editar y publicar un reel]({BASE}/guias/reels/) (en ruso)
 
 ## Enlaces
 """ + "".join(f"- {u}\n" for u in SAME_AS))

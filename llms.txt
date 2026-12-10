@@ -17,11 +17,10 @@ Cristina Pérez es la creadora de KristinaPeres.es. Diseña herramientas de inte
 - [Empresas españolas en Asia Central y el Cáucaso](https://kristinaperes.es/cac/): casos con maquetas de canales de Telegram en el idioma local
 - [Liderkit: de Guarromán a Shymkent](https://kristinaperes.es/cac/liderkit/)
 - [Agrosevilla: la aceituna sevillana en la mesa kazaja](https://kristinaperes.es/cac/agrosevilla/)
-- [ИИ: разборы инструментов](https://kristinaperes.es/ai/) (ruso)
+- [IA: análisis de herramientas](https://kristinaperes.es/ai/) (en ruso)
 - [Ducter: ИИ-партнёр, который сам раздаёт работу агентам](https://kristinaperes.es/ai/ducter/) (ruso)
-- [Как смонтировать и опубликовать рилс](https://kristinaperes.es/guias/reels/) (ruso)
+- [Cómo editar y publicar un reel](https://kristinaperes.es/guias/reels/) (en ruso)
 
 ## Enlaces
-- https://t.me/KristinaPerez9
 - https://www.linkedin.com/in/cristinaperez285/
 - https://github.com/kristinaperez
