@@ -187,7 +187,7 @@ home_ld = graph({
     "name": f"{NAME} | IA para negocios", "isPartOf": {"@id": f"{BASE}/#website"},
     "about": {"@id": f"{BASE}/#owner"}, "mainEntity": {"@id": f"{BASE}/#owner"},
     "primaryImageOfPage": IMAGE, "inLanguage": "es",
-}, event())
+})
 
 home_body = f"""  <main id="contenido">
 
@@ -289,11 +289,11 @@ about_body = f"""  <main id="contenido" class="post-main">
         <ul>
           <li><a href="/#conferencia">Conferencia Global Threads</a>: una hora online y gratuita para aprender a usar Threads sin pagar anuncios.</li>
           <li><a href="/cac/">Empresas españolas en Asia Central y el Cáucaso</a>: casos con maquetas de canales de Telegram en el idioma local.</li>
-          <li><a href="/ai/" lang="ru">Разборы ИИ-инструментов</a> y <a href="/guias/reels/" lang="ru">la guía de Reels</a> (en ruso).</li>
+          <li><a href="/ai/" lang="ru">Разборы ИИ-инструментов</a> y <a href="/guias/reels/">la guía de Reels</a> (en ruso).</li>
           <li><a href="/contacto/">Contacto</a> y <a href="/privacidad/">privacidad</a>.</li>
         </ul>
         <h3>Desde Zaragoza</h3>
-        <p>Vivo y trabajo en Zaragoza. Antes de dedicarme a la IA para negocios trabajé como ingeniera DevOps y de plataforma, construyendo infraestructura en la nube, CI/CD y observabilidad para sistemas en producción.</p>
+        <p>Vivo y trabajo en Zaragoza. Mi base técnica viene de DevOps e ingeniería de plataforma: infraestructura en la nube, CI/CD y observabilidad para sistemas en producción.</p>
       </div>
     </section>
   </main>"""
@@ -372,7 +372,7 @@ priv_body = f"""  <main id="contenido" class="post-main">
         <p>El sitio está alojado en GitHub Pages. Como cualquier servidor web, GitHub puede registrar datos técnicos de cada visita, como la dirección IP, el navegador y la página solicitada, para servir el sitio y protegerlo. Ese tratamiento se rige por la política de privacidad de GitHub.</p>
 
         <h3>Correo electrónico y contacto</h3>
-        <p>Si me escribes a una de las direcciones de la <a href="/contacto/">página de contacto</a>, uso tu dirección y el contenido del mensaje solo para responder a tu consulta. No envíes contraseñas, tokens ni otros datos secretos.</p>
+        <p>Si me escribes a una de las direcciones de la <a href="/contacto/">página de contacto</a>, uso tu dirección y el contenido del mensaje solo para responder a tu consulta. El correo del dominio se gestiona con Zoho Mail, que trata los mensajes según su propia política de privacidad. No envíes contraseñas, tokens ni otros datos secretos.</p>
 
         <h3>Almacenamiento local y cookies</h3>
         <p>El sitio no instala cookies propias ni guarda datos en el almacenamiento local de tu navegador. El navegador puede guardar en caché archivos como estilos e imágenes para cargar las páginas más rápido; puedes borrarlos desde su configuración.</p>
@@ -384,7 +384,7 @@ priv_body = f"""  <main id="contenido" class="post-main">
         <p>Las páginas enlazan a Telegram, LinkedIn, GitHub y otros sitios. Al abrir esos enlaces sales de KristinaPeres.es y se aplican las normas de privacidad de cada servicio.</p>
 
         <h3>Contacto</h3>
-        <p>Para cualquier pregunta sobre esta página, usa la <a href="/contacto/">página de contacto</a>. Este texto describe el funcionamiento real del sitio y no añade datos legales no confirmados.</p>
+        <p>Para cualquier pregunta sobre esta página, usa la <a href="/contacto/">página de contacto</a>. Este texto describe el funcionamiento real del sitio y no incluye datos legales que no estén confirmados.</p>
       </div>
     </section>
   </main>"""
