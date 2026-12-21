@@ -25,6 +25,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/avatar.jpg" />
   <link rel="stylesheet" href="/styles.css?v=2" />
+  <link rel="stylesheet" href="/fly.css?v=1" />
   <noscript><style>.reveal{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
 
   <script type="application/ld+json">{
@@ -91,16 +92,6 @@
     }
   ]
 }</script>
-  <style>
-    .cp-offer{display:flex;position:relative;gap:14px;align-items:flex-start;color:var(--text);text-decoration:none}
-    .cp-offer+.cp-offer{margin-top:18px;padding-top:18px;border-top:1px solid #16376522}
-    .cp-offer svg{flex:none;margin-top:1px}
-    .cp-offer svg,.cp-offer span{color:var(--accent)}
-    .cp-offer h2{font-size:18px;line-height:1.35;letter-spacing:-.02em}
-    .cp-offer p{margin-top:5px;font-size:15px;line-height:1.5;color:#404653}
-    .cp-offer:hover h2,.cp-offer:focus-visible h2{color:#005dbb;text-decoration:underline;text-underline-offset:3px}
-    @media(max-width:480px){.cp-offer{gap:10px}.cp-offer h2{font-size:17px}}
-  </style>
 </head>
 <body>
 
@@ -121,14 +112,42 @@
     </div>
   </nav>
 
-  <main id="contenido">
+  <main id="contenido" class="fly-page">
 
-    <section class="hero">
-      <div class="hero-body">
-        <div class="avatar">
+    <section class="fly" data-fly>
+      <div class="fly__stage">
+        <div class="fly__scene">
+          <div class="fly__art">
+          <svg viewBox="30 130 840 510" aria-hidden="true">
+            <defs>
+              <linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d3dcff"/></linearGradient>
+              <linearGradient id="f2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bccbff"/><stop offset=".6" stop-color="#c9b4f7"/><stop offset="1" stop-color="#9fe3da"/></linearGradient>
+              <linearGradient id="f3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3f8cff"/><stop offset="1" stop-color="#a36bf2"/></linearGradient>
+              <linearGradient id="f4" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c8d1ee"/></linearGradient>
+              <radialGradient id="f5"><stop stop-color="#7d8fd6" stop-opacity=".38"/><stop offset="1" stop-color="#7d8fd6" stop-opacity="0"/></radialGradient>
+            </defs>
+            <ellipse cx="450" cy="606" rx="330" ry="30" fill="url(#f5)"/>
+            <path d="M50 446c0 74 180 134 400 134s400-60 400-134z" fill="url(#f2)"/>
+            <ellipse cx="450" cy="446" rx="400" ry="92" fill="url(#f1)"/>
+            <ellipse cx="450" cy="446" rx="386" ry="85" fill="none" stroke="#fff" stroke-width="3"/>
+            <ellipse cx="455" cy="478" rx="270" ry="34" fill="url(#f5)"/>
+            <path d="M212 376h16v104h-16zM676 376h16v104h-16z" fill="#aab6df"/>
+            <path d="M262 330h380l74 50H188z" fill="#dfe5fb"/>
+            <path d="M188 380h528v15q0 5-5 5H193q-5 0-5-5z" fill="url(#f4)"/>
+            <path d="M318 196h204q12 0 12 12v130H306V208q0-12 12-12z" fill="#28304d"/>
+            <path d="M318 208h204v120H318z" fill="url(#f3)"/>
+            <path d="M340 236h92v11h-92zM340 258h150v7H340zM340 274h126v7H340zM340 290h140v7H340z" fill="#fff" opacity=".85"/>
+            <path d="M306 338h228l24 20H282z" fill="#cbd4ef"/><path d="M282 358h276v5q0 3-3 3H285q-3 0-3-3z" fill="#9eabd6"/>
+            <path d="M226 326h34l-5 36h-24z" fill="#a98bf0"/>
+            <path d="M243 328c-4-36-30-46-42-44 0 24 18 40 42 44zM243 328c-6-48 8-74 22-82 10 28 2 62-22 82zM243 328c8-28 30-38 42-36-2 20-18 34-42 36z" fill="#46bfae"/>
+          </svg>
+            <div class="fly__source" aria-hidden="true"><i style="--k:4"></i><i style="--k:3"></i><i style="--k:2"></i><i style="--k:1"></i><i style="--k:0"></i></div>
+          </div>
+          <div class="fly__copy hero">
+            <div class="avatar">
           <img src="/avatar.jpg" alt="Cristina Pérez" width="148" height="148" />
         </div>
-        <div class="hero-text">
+            <div class="hero-text">
           <h1><span class="name-first">Cristina</span><span class="name-last">Pérez</span></h1>
           <p class="hero-sub">Menos tareas repetitivas. Más tiempo para crecer. Diseño herramientas de inteligencia artificial, automatizaciones y experiencias digitales para pequeñas empresas. Cada solución empieza por un problema concreto.</p>
           <div>
@@ -138,30 +157,20 @@
             </a>
           </div>
         </div>
+          </div>
+        </div>
+        <div class="fly__gallery" id="propuestas"><div class="fly__inner">
+          <h2 class="fly__title" data-fly-late>Mis proyectos</h2>
+          <ul class="fly__row">
+            <li class="fly__card"><a class="fly__paper" href="/uds"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6M9 12l2 2 4-5"/></svg><strong>UDS para mayoristas</strong><span>¿Qué clientes han dejado de hacer pedidos? Te enseño a detectarlos con UDS y a calcular si te compensa ofrecerles puntos para que vuelvan.</span></a></li>
+            <li class="fly__card"><a class="fly__paper" href="/presentacion"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H3zM12 17v4M8 21h8M7 13l4-4 3 2 3-4"/></svg><strong>Desarrollo comercial para pymes</strong><span>¿Cómo atraes a nuevos clientes y consigues que repitan? Explora tres propuestas que combinan experiencias regalo, contenidos para bares y programas de fidelización.</span></a></li>
+            <li class="fly__card"><a class="fly__paper" href="/presentacion/business/"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a7 5 0 0 1 14 0v2M17 5a4 4 0 0 1 0 7M19 15q3 1 3 5"/></svg><strong>Aragón Business Experience</strong><span>Propongo encuentros de networking para conocer a posibles socios en Aragón. En los talleres prácticos aprenderás a crear tu propio negocio con la guía de emprendedores experimentados.</span></a></li>
+            <li class="fly__card"><a class="fly__paper" href="/presentacion/#proyectos"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h14v20H5zM8 6h8v3H8zM9 13h.2M12 13h.2M15 13h.2M9 17h.2M12 17h.2M15 17h.2"/></svg><strong>Tres proyectos para Mercazaragoza</strong><span>Descubre cómo podrían funcionar una degustación de ternasco, un incentivo para pedidos mayoristas y una ruta de turismo industrial. Prueba los simuladores con tus cifras para estimar el margen de cada proyecto.</span></a></li>
+            <li class="fly__card"><a class="fly__paper" href="/tu-propia-voz/"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><strong>Tu propia voz · Taller presencial en Zaragoza</strong><span>¿Qué cuentan de tu negocio cuando tú no estás? Aprende a presentarte a nuevos clientes con un ejemplo de una cafetería de barrio.</span></a></li>
+          </ul>
+        </div></div>
+        <div class="fly__layer" aria-hidden="true"></div>
       </div>
-    </section>
-
-    <section class="section glass" id="propuestas" aria-label="Propuestas y proyectos">
-      <a class="cp-offer" href="/uds">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6M9 12l2 2 4-5"/></svg>
-        <div><h2>UDS para mayoristas <span aria-hidden="true">↗</span></h2><p>¿Qué clientes han dejado de hacer pedidos? Te enseño a detectarlos con UDS y a calcular si te compensa ofrecerles puntos para que vuelvan.</p></div>
-      </a>
-      <a class="cp-offer" href="/presentacion">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H3zM12 17v4M8 21h8M7 13l4-4 3 2 3-4"/></svg>
-        <div><h2>Desarrollo comercial para pymes <span aria-hidden="true">↗</span></h2><p>¿Cómo atraes a nuevos clientes y consigues que repitan? Explora tres propuestas que combinan experiencias regalo, contenidos para bares y programas de fidelización.</p></div>
-      </a>
-      <a class="cp-offer" href="/presentacion/business/">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a7 5 0 0 1 14 0v2M17 5a4 4 0 0 1 0 7M19 15q3 1 3 5"/></svg>
-        <div><h2>Aragón Business Experience <span aria-hidden="true">↗</span></h2><p>Propongo encuentros de networking para conocer a posibles socios en Aragón. En los talleres prácticos aprenderás a crear tu propio negocio con la guía de emprendedores experimentados.</p></div>
-      </a>
-      <a class="cp-offer" href="/presentacion/#proyectos">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h14v20H5zM8 6h8v3H8zM9 13h.2M12 13h.2M15 13h.2M9 17h.2M12 17h.2M15 17h.2"/></svg>
-        <div><h2>Tres proyectos para Mercazaragoza <span aria-hidden="true">↗</span></h2><p>Descubre cómo podrían funcionar una degustación de ternasco, un incentivo para pedidos mayoristas y una ruta de turismo industrial. Prueba los simuladores con tus cifras para estimar el margen de cada proyecto.</p></div>
-      </a>
-      <a class="cp-offer" href="/tu-propia-voz/">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg>
-        <div><h2>Tu propia voz · Taller presencial en Zaragoza <span aria-hidden="true">↗</span></h2><p>¿Qué cuentan de tu negocio cuando tú no estás? Aprende a presentarte a nuevos clientes con un ejemplo de una cafetería de barrio.</p></div>
-      </a>
     </section>
 
     <section class="section glass reveal" id="conferencia" aria-labelledby="conferencia-title">
@@ -225,6 +234,7 @@
     <a href="https://github.com/levinishnikov/personal-site" class="footer-template" target="_blank" rel="noopener noreferrer" title="Plantilla de código abierto de Daniel Levinishnikov">personal-site</a>
   </footer>
   <script src="/site.js" defer></script>
+  <script src="/fly.js?v=1" defer></script>
 
 </body>
 </html>

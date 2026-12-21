@@ -1,0 +1,68 @@
+/* Portada: las hojas con los proyectos salen del escritorio y forman la fila. */
+main.fly-page{max-width:none;padding:0}
+.fly-page>.section{width:calc(100% - 40px);max-width:600px;margin-inline:auto}
+
+.fly{--stage:100svh;--travel:clamp(800px,150vh,1600px);--gap:14px;position:relative;margin-bottom:40px}
+.fly__stage{position:relative}
+.fly__scene{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,64px);min-height:var(--stage);width:100%;max-width:1280px;margin-inline:auto;padding:80px clamp(20px,4vw,56px) 24px}
+.fly__art{position:relative}
+.fly__art>svg{display:block;width:100%;height:auto;overflow:visible}
+/* Punto de salida: en porcentaje del dibujo, para que no se mueva al cambiar el tamaño. */
+.fly__source{position:absolute;left:67%;top:44%;width:13%;aspect-ratio:3/4;transform:translate(-50%,-50%)}
+.fly__source i{position:absolute;inset:0;border-radius:4px;background:#fff;box-shadow:0 0 0 1px #1637651f;transform:translateY(calc(var(--k)*2px)) rotate(3deg) scaleY(.22)}
+.fly__copy.hero{padding:0}
+.fly__copy .avatar{width:104px;height:104px;margin-bottom:22px}
+.fly__copy h1{font-size:clamp(38px,5vw,68px);margin-bottom:14px}
+.fly__copy .hero-sub{font-size:clamp(15px,1.25vw,17px)}
+.fly__copy .hero-cta{min-height:44px}
+
+.fly__gallery{padding:24px clamp(20px,4vw,56px)}
+.fly__inner{width:100%;max-width:1280px;margin-inline:auto}
+.fly__title{font-size:clamp(26px,3vw,40px);font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.fly__row{display:flex;gap:var(--gap);margin:16px -6px 0;padding:6px 6px 14px;list-style:none;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:20px;scrollbar-width:none}
+.fly__row::-webkit-scrollbar{display:none}
+.fly__card{flex:1 0 0;min-width:0;scroll-snap-align:start;display:flex}
+.fly__paper{display:flex;flex-direction:column;width:100%;min-height:clamp(290px,46vh,400px);padding:clamp(14px,1.5vw,22px);border-radius:16px;background:var(--paper);color:var(--text);text-decoration:none;box-shadow:inset 0 0 0 1px #ffffffd9,0 8px 24px #1637651a}
+.fly__card:nth-child(1){--paper:linear-gradient(160deg,#eaf2ff,#b9d4ff)}
+.fly__card:nth-child(2){--paper:linear-gradient(160deg,#f7efff,#dcc2ff)}
+.fly__card:nth-child(3){--paper:linear-gradient(160deg,#ecfdf9,#a9e8dc)}
+.fly__card:nth-child(4){--paper:linear-gradient(160deg,#fff1f6,#ffc9df)}
+.fly__card:nth-child(5){--paper:linear-gradient(160deg,#eff0ff,#c3c6ff)}
+.fly__paper svg{flex:none;color:var(--accent);margin-bottom:14px}
+.fly__paper strong{font-size:clamp(17px,1.5vw,21px);font-weight:700;line-height:1.16;letter-spacing:-.03em;overflow-wrap:break-word}
+.fly__paper span{margin-top:auto;padding-top:14px;font-size:14px;line-height:1.42;color:#404653}
+a.fly__paper{transition:transform .18s ease-out}
+a.fly__paper:hover{transform:translateY(-4px)}
+a.fly__paper:hover strong{color:#005dbb}
+.fly__layer{display:none}
+
+/* Los modos los activa fly.js; sin JS quedan dos secciones normales. */
+.fly.is-pinned{height:calc(var(--stage) + var(--travel))}
+.is-pinned .fly__stage{position:sticky;top:0;height:var(--stage);overflow:hidden}
+.is-pinned .fly__scene{position:absolute;inset:0;min-height:0}
+.is-pinned .fly__gallery{position:absolute;inset:0;display:flex;align-items:center;padding-block:76px 12px}
+:is(.is-pinned,.is-flow) .fly__layer{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+:is(.is-pinned,.is-flow) .fly__source{visibility:hidden}
+.fly__sheet{position:absolute;left:0;top:0;width:var(--w);height:var(--h);transform-style:preserve-3d}
+/* Cada tira va dentro de la anterior y gira sobre su borde: así se curva el papel. */
+.fly__strip{position:absolute;top:0;left:100%;width:100%;height:100%;transform-origin:0 50%;transform-style:preserve-3d}
+.fly__sheet>.fly__strip{left:0;width:calc(var(--w)/var(--bands))}
+.fly__face,.fly__back{position:absolute;inset:0 -1.2px 0 0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fly__strip.is-last>:is(.fly__face,.fly__back){right:0}
+.fly__face .fly__paper{position:absolute;top:0;left:calc(var(--w)/var(--bands)*var(--i)*-1);width:var(--w);height:var(--h);min-height:0;box-shadow:inset 0 0 0 1px #ffffffd9}
+.fly__back{transform:rotateY(180deg);background:linear-gradient(145deg,#fff,#d5dcf0)}
+.fly__sheet>.fly__strip>.fly__back{border-radius:0 16px 16px 0}
+.fly__strip.is-last>.fly__back{border-radius:16px 0 0 16px}
+.fly__shadow{position:absolute;left:0;top:0;border-radius:50%;background:#33406b;filter:blur(3px)}
+
+@media(max-width:740px){
+  .fly__scene{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:8px;padding-top:76px;padding-bottom:0}
+  .fly__copy{order:-1}
+  .fly__copy h1{font-size:40px}
+  .fly__art{margin-inline:-5%}
+  .fly__card{flex:0 0 74%}
+  .fly__paper{min-height:300px;padding:20px}
+  .fly__paper strong{font-size:21px}
+  .fly__paper span{font-size:15px}
+}
+@media print{.fly__layer{display:none!important}.fly__card{opacity:1!important}}
