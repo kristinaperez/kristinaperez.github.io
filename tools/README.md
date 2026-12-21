@@ -14,3 +14,5 @@ Edit the constants and text at the top of `build.py`, then run from the repo roo
     python3 tools/build.py .
 
 Pages under `ai/`, `cac/` and `guias/` are hand-written and are not touched by the script.
+
+**Note (2026-12-21):** `index.html` and `sitemap.xml` are now also edited by hand (offers section, new pages). Re-running `build.py` would overwrite those edits; update the script first or edit the files directly.
