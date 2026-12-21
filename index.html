@@ -91,6 +91,16 @@
     }
   ]
 }</script>
+  <style>
+    .cp-offer{display:flex;position:relative;gap:14px;align-items:flex-start;color:var(--text);text-decoration:none}
+    .cp-offer+.cp-offer{margin-top:18px;padding-top:18px;border-top:1px solid #16376522}
+    .cp-offer svg{flex:none;margin-top:1px}
+    .cp-offer svg,.cp-offer span{color:var(--accent)}
+    .cp-offer h2{font-size:18px;line-height:1.35;letter-spacing:-.02em}
+    .cp-offer p{margin-top:5px;font-size:15px;line-height:1.5;color:#404653}
+    .cp-offer:hover h2,.cp-offer:focus-visible h2{color:#005dbb;text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:480px){.cp-offer{gap:10px}.cp-offer h2{font-size:17px}}
+  </style>
 </head>
 <body>
 
@@ -129,6 +139,25 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="section glass" id="propuestas" aria-label="Propuestas y proyectos">
+      <a class="cp-offer" href="/uds">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6M9 12l2 2 4-5"/></svg>
+        <div><h2>UDS para mayoristas <span aria-hidden="true">↗</span></h2><p>¿Qué clientes han dejado de hacer pedidos? Te enseño a detectarlos con UDS y a calcular si te compensa ofrecerles puntos para que vuelvan.</p></div>
+      </a>
+      <a class="cp-offer" href="/presentacion">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H3zM12 17v4M8 21h8M7 13l4-4 3 2 3-4"/></svg>
+        <div><h2>Desarrollo comercial para pymes <span aria-hidden="true">↗</span></h2><p>¿Cómo atraes a nuevos clientes y consigues que repitan? Explora tres propuestas que combinan experiencias regalo, contenidos para bares y programas de fidelización.</p></div>
+      </a>
+      <a class="cp-offer" href="/presentacion/business/">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a7 5 0 0 1 14 0v2M17 5a4 4 0 0 1 0 7M19 15q3 1 3 5"/></svg>
+        <div><h2>Aragón Business Experience <span aria-hidden="true">↗</span></h2><p>Propongo encuentros de networking para conocer a posibles socios en Aragón. En los talleres prácticos aprenderás a crear tu propio negocio con la guía de emprendedores experimentados.</p></div>
+      </a>
+      <a class="cp-offer" href="/presentacion/#proyectos">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h14v20H5zM8 6h8v3H8zM9 13h.2M12 13h.2M15 13h.2M9 17h.2M12 17h.2M15 17h.2"/></svg>
+        <div><h2>Tres proyectos para Mercazaragoza <span aria-hidden="true">↗</span></h2><p>Descubre cómo podrían funcionar una degustación de ternasco, un incentivo para pedidos mayoristas y una ruta de turismo industrial. Prueba los simuladores con tus cifras para estimar el margen de cada proyecto.</p></div>
+      </a>
     </section>
 
     <section class="section glass reveal" id="conferencia" aria-labelledby="conferencia-title">
