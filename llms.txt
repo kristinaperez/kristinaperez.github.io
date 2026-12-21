@@ -13,6 +13,14 @@ Cristina Pérez es la creadora de KristinaPeres.es. Diseña herramientas de inte
 - [Contacto](https://kristinaperes.es/contacto/): correos info@, contact@, comercio@, ventures@, ideas@kristinaperes.es
 - [Privacidad](https://kristinaperes.es/privacidad/): qué datos usa el sitio
 
+## Propuestas y talleres
+- [Desarrollo comercial para pymes](https://kristinaperes.es/presentacion/): propuestas para atraer nuevos clientes y conseguir que repitan
+- [Aragón Business Experience](https://kristinaperes.es/presentacion/business/): encuentros de networking y talleres prácticos en Aragón
+- [Noticias a medida](https://kristinaperes.es/presentacion/noticias-a-medida/)
+- [Tu propia voz](https://kristinaperes.es/tu-propia-voz/): taller presencial en Zaragoza para presentar tu negocio a nuevos clientes
+- [UDS para mayoristas](https://kristinaperes.es/UDS/): detectar clientes que han dejado de hacer pedidos
+- [España por la mañana](https://kristinaperes.es/espana/): notas sobre la vida en España y noticias de pequeños periódicos europeos
+
 ## Casos y guías
 - [Empresas españolas en Asia Central y el Cáucaso](https://kristinaperes.es/cac/): casos con maquetas de canales de Telegram en el idioma local
 - [Liderkit: de Guarromán a Shymkent](https://kristinaperes.es/cac/liderkit/)
