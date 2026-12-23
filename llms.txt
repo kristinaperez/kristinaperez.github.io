@@ -21,6 +21,14 @@ Cristina Pérez es la creadora de KristinaPeres.es. Diseña herramientas de inte
 - [Ducter: ИИ-партнёр, который сам раздаёт работу агентам](https://kristinaperes.es/ai/ducter/) (ruso)
 - [Cómo editar y publicar un reel](https://kristinaperes.es/guias/reels/) (en ruso)
 
+## Servicios y proyectos
+- [Desarrollo comercial para pymes](https://kristinaperes.es/presentacion/): propuestas y proyectos de Mercazaragoza.
+- [UDS para mayoristas](https://kristinaperes.es/UDS/): fidelización de clientes y pedidos.
+- [Aragón Business Experience](https://kristinaperes.es/presentacion/business/): programa de visitas y reuniones en Zaragoza.
+- [Noticias a medida](https://kristinaperes.es/presentacion/noticias-a-medida/): demostración de prensa personalizada.
+- [Tu propia voz](https://kristinaperes.es/tu-propia-voz/)
+- [España por la mañana](https://espana.kristinaperes.es/): notas y lecturas de Cristina Pérez.
+
 ## Enlaces
 - https://www.linkedin.com/in/cristinaperez285/
 - https://github.com/kristinaperez
